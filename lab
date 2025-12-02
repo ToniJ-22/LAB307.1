@@ -1,0 +1,18 @@
+const distanceNeeded = 1500
+const pricePer = 3
+const budget = 175
+const fiftyFivemil = 55
+const sixty = 60
+const sevenFive = 75
+const thirty=30
+const twoEight=28
+const twoThree=23
+
+//55miles  -- 30gallons
+//60miles -- 28 gallons
+//75miles -- 23 gallons
+
+//my speed is 55 mph and am burning 30gallons
+// my distance is 1500 miles but only have 175$
+//Price per gallon is $3
+console.log("distanceNeeded" / fiftyFivemil  )== thirty
